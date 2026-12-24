@@ -17,7 +17,7 @@
 
 ## 相关项目
 
-[AbooutWeb/awesome-wechat-weapp](https://github.com/AbooutWeb/awesome-wechat-weapp) · [AboutLua/awesome-lua](https://github.com/AboutLua/awesome-lua) · [AboutUnityShader/Awesome-Unity-Shader](https://github.com/AboutUnityShader/Awesome-Unity-Shader) · [Game-Challenge/awesome-dotnet-core](https://github.com/Game-Challenge/awesome-dotnet-core) · [Related-Book/awesome-adb](https://github.com/Related-Book/awesome-adb)
+[AboutWebDev/awesome-wechat-weapp](https://github.com/AboutWebDev/awesome-wechat-weapp) · [AboutLua/awesome-lua](https://github.com/AboutLua/awesome-lua) · [AboutUnityShader/Awesome-Unity-Shader](https://github.com/AboutUnityShader/Awesome-Unity-Shader) · [Game-Challenge/awesome-dotnet-core](https://github.com/Game-Challenge/awesome-dotnet-core) · [Related-Book/awesome-adb](https://github.com/Related-Book/awesome-adb)
 
 ## 相关专题
 
